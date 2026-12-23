@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.1"
+  version: "0.6.0"
 
 package:
   name: pyglenn
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/ProfLeao/pyglenn/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 4a9c60c00ef015361992bae4c3d6c92d3f9858dc7de15614644a40a88f4d886e
+  sha256: f66e32015cd148c99c8d60b22d7f0b12f1a5534f75182fb8354607f763fef7a6
 
 build:
   number: 0
